@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<list key="EGit.KnownHosts">
+		<item value="git.eclipse.org"/>
+		<item value="bitbucket.org"/>
+		<item value="github.com"/>
+	</list>
+	<list key="RepositorySelectionPage.UsedUris">
+		<item value="https://github.com/Azizghouse/TideWebsite.git"/>
+		<item value="https://github.com/Azizghouse/TestingTide.git"/>
+		<item value="https://github.com/Azizghouse/SeleniumTide.git"/>
+		<item value="https://github.com/Azizghouse/TestingSelenium.git"/>
+		<item value="https://github.com:8080/Azizghouse/TestingSelenium.git"/>
+		<item value="https://github.com/Azizghouse/Test.git"/>
+		<item value="https://github.com/Azizghouse/TideTest.git"/>
+		<item value="https://github.com/Azizghouse/TideAutomation.git"/>
+	</list>
+	<list key="CommitDialog.authorValues">
+		<item value="M1082745 &lt;M1082745@MT-5CG1478YK4&gt;"/>
+	</list>
+	<list key="CommitDialog.committerValues">
+		<item value="M1082745 &lt;M1082745@MT-5CG1478YK4&gt;"/>
+	</list>
+	<section name="org.eclipse.egit.ui.internal.staging.StagingView">
+		<item key="MAIN_SASH_FORM_ORIENTATION_VERTICAL" value="false"/>
+		<item key="HORIZONTAL_SASH_FORM_WEIGHT" value="500,500"/>
+		<item key="STAGING_SASH_FORM_WEIGHT" value="595,404"/>
+		<item key="sortItemState" value="false"/>
+	</section>
+	<section name="GitCommitMessageComponent">
+		<list key="C:\Users\M1082745\git\TideAutomation\.git">
+			<item value="empty"/>
+		</list>
+		<list key="C:\Users\M1082745\git\TideTest\.git">
+			<item value="empty"/>
+		</list>
+		<list key="C:\Users\M1082745\git\TideTest1\.git">
+			<item value="empty"/>
+		</list>
+		<list key="C:\Users\M1082745\git\Test\.git">
+			<item value="empty"/>
+		</list>
+		<list key="C:\Users\M1082745\git\SeleniumTide\.git">
+			<item value="empty"/>
+		</list>
+		<list key="C:\Users\M1082745\git\TestingTide\.git">
+			<item value="empty"/>
+		</list>
+	</section>
+	<section name="org.eclipse.egit.ui.internal.push.PushResultDialog.dialogBounds">
+		<item key="DIALOG_X_ORIGIN" value="534"/>
+		<item key="DIALOG_Y_ORIGIN" value="192"/>
+		<item key="DIALOG_WIDTH" value="875"/>
+		<item key="DIALOG_HEIGHT" value="503"/>
+		<item key="DIALOG_FONT_NAME" value="1|Segoe UI|9.0|0|WINDOWS|1|-18|0|0|0|400|0|0|0|1|0|0|0|0|Segoe UI"/>
+		<list key="sashWeights">
+			<item value="600"/>
+			<item value="400"/>
+		</list>
+	</section>
+</section>

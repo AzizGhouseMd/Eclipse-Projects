@@ -1,0 +1,42 @@
+package com.jdbc.zoo;
+
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.PreparedStatement;
+
+public class Database {
+
+	ppublic static void main(String[] args) 
+	{
+		try {
+			Class.forName("com.mysql.jdbc.Driver");
+			
+			String url = "jdbc:mysql://localhost:3306/mysql";
+			String username = "root";
+			String password = "root";
+			
+			
+			Connection con = DriverManager.getConnection(url,username,password);
+			
+			String query= "insert into zoo1(AnimalId,Name,Age,speciesType) values(?,?,?,?)";
+			
+			PreparedStatement pstmt= con.prepareStatement(query);
+			
+			pstmt.setIntString(1,"Dog","10","Seberian Husky");
+			
+			
+			
+			
+			
+			
+		}catch (Exception e)
+		{
+			e.printStackTrace();
+		}
+		
+		
+	
+
+	}
+
+}
